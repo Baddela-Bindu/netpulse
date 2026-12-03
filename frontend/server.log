@@ -1,5 +1,5 @@
 Traceback (most recent call last):
-  File "/Users/bzalte/Desktop/Capstone_Project/net-pulse-capstone/frontend/server.py", line 31, in <module>
+  File "/home/bbaddela615/Desktop/Capstone project/net-pulse-capstone/frontend/server.py", line 31, in <module>
     with socketserver.TCPServer(("", PORT), FrontendHandler) as httpd:
   File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 452, in __init__
     self.server_bind()
